@@ -1,0 +1,32 @@
+# ===== RTP - Lang =====
+
+command-names:
+  overworld: "עולם-רגיל"
+  nether: "גיהינום"
+  end: "אנד"
+
+gui:
+  title: "&#f39a6bשיגור ראנדומלי"
+  items:
+    overworld:
+      name: "&#36B153ע&#41B85Dו&#4BBE66ל&#56C570ם ר&#4BBE66ג&#41B85Dי&#36B153ל"
+      lore: "&#B9B8B3לחץ כדי להשתגר למיקום אקראי בעולם הרגיל"
+    end:
+      name: "&#E9F3A3א&#E3ECA1נ&#E9F3A3ד"
+      lore: "&#B9B8B3לחץ כדי להשתגר למיקום אקראי באנד"
+    nether:
+      name: "&#F16C2Cג&#F67639י&#FA8147ה&#FF8B54י&#FA8147נ&#F67639ו&#F16C2Cם"
+      lore: "&#B9B8B3לחץ כדי להשתגר למיקום אקראי בגיהינום"
+
+messages:
+  teleported: "&#ff2626השתגרת למיקום אקראי של &f%cords%"
+  cooldown: "&#ff2626אתה יכול להשתגר למיקום רנדומלי בעוד &f%cooldown%"
+  closed:
+    overworld: "&cהעולם הרגיל סגור"
+    nether: "&cהגיהינום סגור"
+    end: "&cהאנד סגור"
+  no-permission: "&cאין לך הרשאה להשתמש בפקודה"
+  world-missing: "&cהעולם לא נמצא, פנה לצוות"
+  cross-world-disabled: "&cאי אפשר להשתגר בין עולמות"
+  failed: "&cלא נמצא מיקום בטוח, נסה שוב"
+  reloaded: "&#B9B8B3הפלאגין עבר ריענון"
